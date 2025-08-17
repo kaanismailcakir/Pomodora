@@ -1,0 +1,171 @@
+body{
+    background-color:#778899;
+}
+.Text{
+    margin-top: 5%;
+    margin: 0;
+    position: fixed;
+    background-color:blanchedalmond;
+    top: 8%;
+    width: 20rem;
+    border-radius: 10px;
+    left: 39%;
+}
+.Textp{
+    text-align: center;
+    font-family: fantasy;
+    font-size: 40px;
+}
+
+.Dakika{
+    margin: 0;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+.DakikaSayar{
+    height:5.5rem;
+    width: 15rem;
+    background-color: blanchedalmond;
+    font-family: fantasy;
+    border-radius:10px ;
+    text-align: center;
+    font-size: 450%;
+}
+
+/* .Start{
+    margin: 0;
+    position: fixed;
+    top: 65%;
+    left: 42%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+.Startbutton{
+    height: 40px;
+    width: 70px;
+    background-color: blanchedalmond;
+    font-family: fantasy;
+    border-radius:10px ;
+} */
+/* .Stop{
+    margin: 0;
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+.stopButton{
+    height: 40px;
+    width: 70px;
+    background-color: blanchedalmond;
+    font-family: fantasy;
+    border-radius:10px ;
+/* } */
+/* .Restart{
+    margin: 0;
+    position: absolute;
+    top: 65%;
+    left: 58%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+.Restartbutton{
+    height: 40px;
+    width: 70px;
+    background-color: blanchedalmond;
+    font-family: fantasy;
+    border-radius:10px ;
+} */ 
+
+
+
+.Startbutton {
+    height: 50px;
+    width: 80px;
+    margin: 0;
+    position: fixed;
+    top: 61%;
+    left: 40%;
+    padding: 10px 15px;
+    font-size: 24px;
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+    color: #fff;
+    background-color: #0a0f0d;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #999;
+  }
+  
+  .Startbutton:hover {background-color: #3e8e41}
+  
+  .Startbutton:active {
+    background-color: #3e8e41;
+    box-shadow: 0 5px #666;
+    transform: translateY(4px);}
+
+
+.stopButton {
+    height: 50px;
+    width: 80px;
+    margin: 0;
+    position: fixed;
+    top: 61%;
+    left: 47%;
+    padding: 10px 15px;
+    font-size: 24px;
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+    color: #fff;
+    background-color: #0a0f0d;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #999;
+    }
+      
+    .stopButton:hover {background-color: #3e8e41}
+      
+    .stopButton:active {
+       background-color: #3e8e41;
+       box-shadow: 0 5px #666;
+       transform: translateY(4px);}
+
+
+
+ .Restartbutton {
+    height: 50px;
+    width: 106px;
+    margin: 0;
+    position: fixed;
+    top: 61%;
+    left: 54%;
+    padding: 10px 15px;
+    font-size: 24px;
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+    color: #fff;
+    background-color: #0a0f0d;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #999;
+    }
+          
+    .Restartbutton:hover {background-color: #3e8e41}
+          
+    .Restartbutton:active {
+        background-color: #3e8e41;
+        box-shadow: 0 5px #666;
+        transform: translateY(4px);
+    }
+
+
+
+
+
